@@ -1,0 +1,89 @@
+{
+  "item": {
+    "id": "com.Dreamqiu.shark",
+    "restype": "quick_app",
+    "name": "饥饿鲨",
+    "description": "潜入深海，化身饥饿的鲨鱼。在这款快节奏生存游戏中，你需要不断捕食来升级变强，在随机生成的海洋世界中生存下去。\n核心玩法：\n- 摇杆操控鲨鱼移动，吃掉比自己弱小的鱼来获取经验和金币\n- 三种游戏模式：普通冲分、无尽存档、限时挑战\n- 随机地图，每一局都是全新的深海冒险\n丰富内容：\n- 十几种等级的怪物、人类渔夫、水母、Boss 等多样敌人\n- 七种可解锁鲨鱼形态，每种附带专属 Buff\n- 连击系统、成就系统、每日任务、排行榜\n- 道具商店购买回血药、还魂丹、兴奋剂\n售价3.99，请前往爱发电购买\nQQ群4：1134857372",
+    "preview": [
+      "media/9pro-2026-06-22-20-37-12-230x328.png",
+      "media/9pro-2026-06-22-20-39-54.png",
+      "media/9pro-2026-06-22-20-39-32.png",
+      "media/9pro-2026-06-22-20-37-26.png",
+      "media/9pro-2026-06-22-20-37-21.png",
+      "media/10-2026-06-23-00-43-00.png",
+      "media/10-2026-06-23-00-25-19.png",
+      "media/10-2026-06-23-00-25-16.png",
+      "media/10-2026-06-23-00-25-10.png",
+      "media/10-2026-06-23-00-24-49.png",
+      "media/10-2026-06-23-00-24-47.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/OSL (5).png",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "教程",
+      "url": "https://www.bilibili.com/opus/1052333185858273287",
+      "icon": "book-open"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.6.0",
+      "file_name": "downloads/rw_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmrw5xring": {
+      "version": "1.6.0",
+      "file_name": "downloads/rw_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmrw6": {
+      "version": "1.6.0",
+      "file_name": "downloads/rw_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmb10": {
+      "version": "1.6.0",
+      "file_name": "downloads/10_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmb10p": {
+      "version": "1.6.0",
+      "file_name": "downloads/pro_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmb10nfc": {
+      "version": "1.6.0",
+      "file_name": "downloads/10_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmb11": {
+      "version": "1.6.0",
+      "file_name": "downloads/10_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmb11nfc": {
+      "version": "1.6.0",
+      "file_name": "downloads/10_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmb9": {
+      "version": "1.6.0",
+      "file_name": "downloads/9_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    },
+    "xmb9p": {
+      "version": "1.6.0",
+      "file_name": "downloads/pro_com.Dreamqiu.shark.release.1.6.0.rpk",
+      "versionCode": 160
+    }
+  },
+  "ext": {}
+}
